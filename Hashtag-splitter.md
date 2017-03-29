@@ -34,3 +34,21 @@ This function return the parsed sentence as well as its probability
 ## Performance
 
 The initial performance of the algorithm were very bad, around 1s to split ```#dayofmylife``` and more than 10s to parse ```#awesomedayofmylife``` due to some performance issues of *NLTK*, for this reason I choose to transfer the frequency list in a dictionary and use it to compute the probability, now for the tag ```#awesomedayofmylife``` it takes only 0.0003s to split it correctly
+
+## Results
+A real example can be tested using the ```demo_split.py```, the output should be something like:
+```
+makeupartist -> makeup artist
+somewhere -> somewhere
+life -> life
+beautyblogger -> beautyblogger
+timeflies -> time flies
+instadaily -> instadaily
+like44like -> like 44 like
+makeuplife -> makeup life
+workinggirl -> working girl
+lifeofadventure -> life of adventure
+letsgosomewhere -> lets go somewhere
+```
+
+The major problem is the corpus the is not updated with current web terms, as *blog, blogger, instagram, iphone etc*
