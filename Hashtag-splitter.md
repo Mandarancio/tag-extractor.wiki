@@ -51,4 +51,6 @@ lifeofadventure -> life of adventure
 letsgosomewhere -> lets go somewhere
 ```
 
+Over the top 1000 English hash tag it has percision of 91.7% and it takes 0.04s to split all 1000 tags (average per tag 0.04ms)
+
 The major problem is the corpus the is not updated with current web terms, as *blog, blogger, instagram, iphone etc*
